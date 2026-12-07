@@ -1,31 +1,59 @@
-# SERVICIO COMUNITARIO - 7MO SEMESTRE
+<div align="center">
 
-## Plataforma Educativa Escuela para el Emprendimiento Maria Auxiliadora 
-Proyecto Frontend
+# Escuela para el Emprendimiento María Auxiliadora
 
- Interfaz moderna para mostrar cursos, horarios y contacto. Ideal para instituciones educativas o proyectos de formación.
+Plataforma educativa para mostrar los cursos, horarios y canales de contacto de la escuela. Proyecto de Servicio Comunitario del 7.º semestre, 2024.
 
-### Estructura y Funcionalidad
-- Componentes reutilizables: Header, Footer, Main, Horario
-- Páginas: Home, Courses, DetalleCurso, Contacto, QuienesSomos, FAQ, Testimonios
-- Hooks personalizados: `ScrollToTop`
-- Assets gráficos
+![React](https://img.shields.io/badge/React_18-0D233A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-0D233A?style=for-the-badge&logo=vite&logoColor=A78BFA)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_3-0D233A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![Vercel](https://img.shields.io/badge/Vercel-0D233A?style=for-the-badge&logo=vercel&logoColor=white)
 
-### Tecnologías y Herramientas
-- React (JSX)
-- Vite 
-- Tailwind CSS 
-- PostCSS
-- ESLint
-- Vercel (deploy)
+</div>
 
-### Enfoque
-UI ligera, modular y fácil de adaptar. Pensada para catálogo de cursos, detalles y contacto.
+## Acerca del proyecto
 
-### Estructura de carpetas
-- `src/components/` — Componentes principales
-- `src/pages/` — Páginas del sitio
-- `src/assets/` — Imágenes y recursos
-- `src/hooks/` — Hooks personalizados
+Interfaz moderna, ligera y modular para el catálogo de cursos de una institución educativa, con el detalle de cada curso, sus horarios y los datos de contacto. Está pensada para adaptarse con facilidad a otras instituciones o proyectos de formación.
 
-7mo Semestre 2024 (Serv. Comunitario) 
+## Funcionalidades
+
+- Catálogo de cursos con una página de detalle para cada uno y su horario.
+- Secciones de Quiénes somos, Testimonios, Preguntas frecuentes y Contacto.
+- Componentes reutilizables (encabezado, pie de página, contenido principal y horario) y página de error 404.
+- Desplazamiento al inicio en cada cambio de página.
+
+## Tecnologías
+
+| Tecnología | Uso |
+|---|---|
+| React 18 (JSX) | Construcción de la interfaz por componentes |
+| React Router | Navegación entre páginas |
+| Vite | Entorno de desarrollo y compilación |
+| Tailwind CSS y PostCSS | Estilos y diseño adaptable |
+| ESLint | Revisión del código |
+| Vercel | Despliegue |
+
+## Estructura del proyecto
+
+```
+servicio-comunitario/
+├── src/
+│   ├── assets/       Imágenes y recursos
+│   ├── components/   Header, Footer, Main y Horario
+│   ├── hooks/        ScrollToTop
+│   ├── pages/        Home, Courses, DetalleCurso, QuienesSomos,
+│   │                 Testimonios, FAQ, Contacto y 404
+│   ├── App.jsx       Rutas de la aplicación
+│   └── main.jsx      Punto de entrada
+├── index.html
+├── package.json
+├── tailwind.config.js
+└── vite.config.js
+```
+
+## Autores
+
+Desarrollado por **Sneider Araque** y **Rúbel Maneiro**.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Sneider22-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sneider22)
+[![GitHub](https://img.shields.io/badge/GitHub-rmaneiro28-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rmaneiro28)
