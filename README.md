@@ -4,10 +4,10 @@
 
 Plataforma educativa para mostrar los cursos, horarios y canales de contacto de la escuela. Proyecto de Servicio Comunitario del 7.º semestre, 2024.
 
-![React](https://img.shields.io/badge/React_18-0D233A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-0D233A?style=for-the-badge&logo=vite&logoColor=A78BFA)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_3-0D233A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-![Vercel](https://img.shields.io/badge/Vercel-0D233A?style=for-the-badge&logo=vercel&logoColor=white)
+![React](docs/badges/react-18.svg)
+![Vite](docs/badges/vite.svg)
+![Tailwind CSS](docs/badges/tailwind-css-3.svg)
+![Vercel](docs/badges/vercel.svg)
 
 </div>
 
@@ -55,5 +55,5 @@ servicio-comunitario/
 
 Desarrollado por **Sneider Araque** y **Rúbel Maneiro**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Sneider22-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sneider22)
-[![GitHub](https://img.shields.io/badge/GitHub-rmaneiro28-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rmaneiro28)
+[![GitHub](docs/badges/github-sneider22.svg)](https://github.com/Sneider22)
+[![GitHub](docs/badges/github-rmaneiro28.svg)](https://github.com/rmaneiro28)
